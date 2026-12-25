@@ -17,6 +17,9 @@ const KEGIATAN = [
     link: ""
   },
   {
-    
+    tanggal: "Januari 2026",
+    judul: "Pelantikan",
+    keterangan: "Akan Segera diinformasikan",
+    link: ""
   },
 ];
