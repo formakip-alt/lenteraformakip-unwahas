@@ -5,19 +5,18 @@ const KEGIATAN = [
   {
     tanggal: "25-30 Desember 2026",
     judul: "Open Recruitment Pengurus Formakip",
-    keterangan: "Link Pendaftaran dibawah ini",
-    link: "https://forms.gle/7QxoZo4GMkFXXdR8A"
+    keterangan: "Link Pendaftaran",
+    link: "https://forms.gle/7QxoZo4GMkFXXdR8A",
+    keterangan: "Panduan Pendaftaran",
+    link: "https://drive.google.com/drive/folders/1aIJ4JrHBsHIVemay5MZGJ7jRgdmgDk-T?usp=drive_link"
   },
   {
-    tanggal: "Tanggal kegiatan",
-    judul: "Contoh: Pelatihan Pengembangan Diri",
-    keterangan: "Pelatihan untuk anggota penerima KIP-K.",
-    link: "https://forms.gle/GANTI-LINK-DAFTAR"
-  },
-  {
-    tanggal: "Tanggal kegiatan",
-    judul: "Contoh: Bakti Sosial",
-    keterangan: "Kegiatan pengabdian kepada masyarakat.",
+    tanggal: "2 Januari 2026",
+    judul: "Wawancara",
+    keterangan: "Akan Segera diinformasikan",
     link: ""
+  },
+  {
+    
   },
 ];
