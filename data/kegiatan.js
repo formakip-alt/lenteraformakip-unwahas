@@ -6,7 +6,12 @@ const KEGIATAN = [
     tanggal: "25-30 Desember 2026",
     judul: "Open Recruitment Pengurus Formakip",
     keterangan: "Link Pendaftaran",
-    link: "https://forms.gle/7QxoZo4GMkFXXdR8A",
+    link: "https://forms.gle/7QxoZo4GMkFXXdR8A"
+  },
+  {
+    tanggal: "2 Januari 2026",
+    judul: "Panduan Pendaftaran",
+    keterangan: "Cek Panduannya",
     link: "https://drive.google.com/drive/folders/1aIJ4JrHBsHIVemay5MZGJ7jRgdmgDk-T?usp=drive_link"
   },
   {
