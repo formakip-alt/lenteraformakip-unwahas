@@ -1,0 +1,46 @@
+// Menyusun halaman dari file di folder data/. Tidak perlu diedit.
+function buat(tag, teks, kelas) {
+  const el = document.createElement(tag);
+  if (teks) el.textContent = teks;
+  if (kelas) el.className = kelas;
+  return el;
+}
+function tambah(induk, ...anak) { induk.append(...anak); return induk; }
+function tautan(teks, url, kelas) {
+  const a = buat("a", teks, kelas);
+  a.href = url; a.target = "_blank"; a.rel = "noopener";
+  return a;
+}
+function bagian(id, judul, sub, isi) {
+  tambah(document.getElementById(id), buat("h2", judul), buat("p", sub, "sub"), isi);
+}
+
+const vm = buat("div", "", "grid");
+const misi = buat("ol");
+TENTANG.misi.forEach(m => misi.append(buat("li", m)));
+tambah(vm, tambah(buat("div", "", "kartu"), buat("h3", "Visi"), buat("p", TENTANG.visi)),
+           tambah(buat("div", "", "kartu"), buat("h3", "Misi"), misi));
+bagian("isi-tentang", "Tentang Kami", TENTANG.pengantar, vm);
+
+const agenda = buat("div", "", "grid");
+KEGIATAN.forEach(k => {
+  const kartu = tambah(buat("article", "", "kartu"), buat("time", k.tanggal), buat("h3", k.judul), buat("p", k.keterangan));
+  if (k.link) kartu.append(tautan("Lihat selengkapnya", k.link, "lanjut"));
+  agenda.append(kartu);
+});
+bagian("isi-kegiatan", "Informasi Kegiatan", "Agenda dan kegiatan terbaru Formakip.", agenda);
+
+function daftarLink(data) {
+  const grid = buat("div", "", "grid");
+  data.forEach(d => grid.append(tambah(tautan("", d.link, "kartu klik"), buat("h3", d.judul), buat("p", d.keterangan), buat("span", d.tombol, "btn"))));
+  return grid;
+}
+bagian("isi-laporan", "Kanal Laporan", "Pilih cara yang paling nyaman untuk menyampaikan laporan atau pertanyaan.", daftarLink(LAPORAN));
+bagian("isi-transparansi", "Transparansi Formakip", "Dokumen organisasi untuk anggota.", daftarLink(TRANSPARANSI));
+
+// Menandai menu bagian yang sedang dibaca
+const pengamat = new IntersectionObserver(daftar => daftar.forEach(e => {
+  const a = document.querySelector('.menu a[href="#' + e.target.id + '"]');
+  a.classList.toggle("aktif", e.isIntersecting);
+}), { rootMargin: "-45% 0px -50% 0px" });
+document.querySelectorAll("section").forEach(s => pengamat.observe(s));

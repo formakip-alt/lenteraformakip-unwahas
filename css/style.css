@@ -1,0 +1,27 @@
+:root{--teal:#02666a;--navy:#0a4255;--gold:#e5a93a;--mist:#eef6f5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:Montserrat,Arial,sans-serif;color:var(--navy);background:#fff;line-height:1.7}
+a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1080px;margin:auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid #d5e8e6}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800}.brand img{width:48px}
+.menu{display:flex;gap:6px;overflow-x:auto;max-width:100%;font-size:14px;font-weight:600;white-space:nowrap}
+.menu a{padding:8px 14px;border-radius:30px}.menu a:hover{background:var(--mist)}.menu a.aktif{background:var(--teal);color:#fff}
+header{background:var(--mist);border-radius:0 0 50% 50%/0 0 48px 48px;border-bottom:5px solid var(--gold)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:80px}
+.hero img{width:100%}h1{font-size:40px;line-height:1.25;font-weight:800}header p{margin:18px 0 26px;max-width:52ch}
+.btn{display:inline-block;background:var(--teal);color:#fff;border:2px solid var(--teal);padding:11px 24px;border-radius:40px;font-weight:700;font-size:14px;margin:0 8px 8px 0}
+.garis{background:transparent;color:var(--teal)}
+section{padding:68px 0}h2{font-size:28px;font-weight:800}.sub{margin:6px 0 30px;max-width:62ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
+.kartu{display:block;background:#fff;color:var(--navy);border:1px solid #d5e8e6;border-top:5px solid var(--teal);border-radius:16px;padding:26px}
+.kartu h3{margin-bottom:8px}.kartu p{font-size:14px}ol{padding-left:18px;font-size:14px}li{margin-bottom:8px}
+time{font-size:13px;font-weight:700;color:var(--teal)}
+.lanjut{display:inline-block;margin-top:14px;font-size:14px;font-weight:700;text-decoration:underline}
+.klik{border-top-color:var(--gold);transition:transform .15s}.klik:hover{transform:translateY(-4px)}.klik .btn{margin-top:18px}
+#kegiatan{background:var(--mist)}#laporan{background:var(--navy);color:#fff}
+footer{background:var(--teal);color:#fff;text-align:center;padding:30px 22px;font-size:13px}footer a{text-decoration:underline}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding-top:36px}.hero img{order:-1;max-width:260px;margin:auto}h1{font-size:29px}section{padding:48px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.klik{transition:none}}
