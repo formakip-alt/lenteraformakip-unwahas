@@ -7,7 +7,6 @@ const KEGIATAN = [
     judul: "Open Recruitment Pengurus Formakip",
     keterangan: "Link Pendaftaran",
     link: "https://forms.gle/7QxoZo4GMkFXXdR8A",
-    keterangan: "Panduan Pendaftaran",
     link: "https://drive.google.com/drive/folders/1aIJ4JrHBsHIVemay5MZGJ7jRgdmgDk-T?usp=drive_link"
   },
   {
