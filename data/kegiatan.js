@@ -3,10 +3,10 @@
 // "link" boleh dikosongkan ("") jika tidak ada.
 const KEGIATAN = [
   {
-    tanggal: "Tanggal kegiatan",
-    judul: "Contoh: Rapat Kerja Pengurus",
-    keterangan: "Penyusunan program kerja Formakip.",
-    link: ""
+    tanggal: "25-30 Desember 2026",
+    judul: "Open Recruitment Pengurus Formakip",
+    keterangan: "Link Pendaftaran dibawah ini",
+    link: "https://forms.gle/7QxoZo4GMkFXXdR8A"
   },
   {
     tanggal: "Tanggal kegiatan",
