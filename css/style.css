@@ -43,9 +43,3 @@ footer{background:var(--teal);color:#fff;text-align:center;padding:30px 22px;fon
 #laporan .wrap{position:relative;width:100%;max-width:860px;max-height:100%;overflow-y:auto;background:#fff;color:#0a4255;border-radius:20px;border-top:7px solid #e5a93a;padding:32px 26px;transform:translateY(40px) scale(.95);transition:transform .35s ease}
 #laporan.buka{opacity:1;visibility:visible;transition:opacity .35s}
 #laporan.buka .wrap{transform:none}
-header .hero>img{animation:cahaya 3s ease-in-out infinite}
-@keyframes cahaya{
-  0%,100%{box-shadow:0 0 0 14px rgba(255,255,255,.12),0 0 20px 8px rgba(229,169,58,.25)}
-  50%{box-shadow:0 0 0 14px rgba(255,255,255,.18),0 0 70px 30px rgba(229,169,58,.7)}
-}
-@media(prefers-reduced-motion:reduce){header .hero>img{animation:none}}
