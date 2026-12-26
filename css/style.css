@@ -48,3 +48,6 @@ header .btn{box-shadow:0 5px 0 rgba(0,0,0,.28)}
 header .btn:active{transform:translateY(4px);box-shadow:0 1px 0 rgba(0,0,0,.28)}
 header h1{text-shadow:0 3px 0 rgba(0,0,0,.25),0 8px 18px rgba(0,0,0,.25)}
 header .hero>img{box-shadow:0 0 0 14px rgba(255,255,255,.12),0 30px 40px rgba(0,0,0,.4)}
+header .hero>img{box-shadow:0 0 0 14px rgba(255,255,255,.12)!important;animation:none!important}
+.kartu{transition:transform .6s cubic-bezier(.22,1,.36,1),box-shadow .6s ease!important;will-change:transform}
+header .btn{transition:transform .25s ease,box-shadow .25s ease}
