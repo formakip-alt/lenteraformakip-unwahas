@@ -43,3 +43,8 @@ footer{background:var(--teal);color:#fff;text-align:center;padding:30px 22px;fon
 #laporan .wrap{position:relative;width:100%;max-width:860px;max-height:100%;overflow-y:auto;background:#fff;color:#0a4255;border-radius:20px;border-top:7px solid #e5a93a;padding:32px 26px;transform:translateY(40px) scale(.95);transition:transform .35s ease}
 #laporan.buka{opacity:1;visibility:visible;transition:opacity .35s}
 #laporan.buka .wrap{transform:none}
+.kartu{box-shadow:0 2px 0 #c9e0dd,0 7px 0 #b5d3cf,0 18px 30px rgba(10,66,85,.22)!important}
+header .btn{box-shadow:0 5px 0 rgba(0,0,0,.28)}
+header .btn:active{transform:translateY(4px);box-shadow:0 1px 0 rgba(0,0,0,.28)}
+header h1{text-shadow:0 3px 0 rgba(0,0,0,.25),0 8px 18px rgba(0,0,0,.25)}
+header .hero>img{box-shadow:0 0 0 14px rgba(255,255,255,.12),0 30px 40px rgba(0,0,0,.4)}
