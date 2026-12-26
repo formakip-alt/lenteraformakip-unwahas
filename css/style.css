@@ -88,3 +88,21 @@ header .btn[href="#laporan"]{font-size:17px;padding:16px 34px;background:#ffc247
 header .btn[href="#laporan"]::before{content:"📢  "}
 @media(max-width:720px){nav .wrap{justify-content:center!important}.menu{display:grid!important;grid-template-columns:1fr 1fr;width:100%;border-radius:18px}.menu a{font-size:13px!important;padding:7px!important}.menu a:last-child:nth-child(odd){grid-column:1/-1}}
 @media(max-width:420px){header .btn[href="#laporan"]{font-size:15px;padding:14px 20px;white-space:nowrap}}
+/* ===== RINGAN TAPI EFEK TETAP ===== */
+/* grain tetap ada, tanpa mode campur yang berat */
+body::after{mix-blend-mode:normal!important;opacity:.1!important}
+body{background-attachment:scroll!important}
+
+/* kaca buram hanya di menu, bagian lain dibuat tembus biasa */
+header .hero>div,section .wrap{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+nav .wrap{backdrop-filter:blur(8px)!important;-webkit-backdrop-filter:blur(8px)!important;background:rgba(255,255,255,.8)!important}
+#tentang .wrap,#laporan .wrap{background:rgba(255,255,255,.97)!important}
+
+/* gerakan tetap ada, dengan cara yang lebih ringan */
+header::before{inset:0 0 -660px!important;animation:naikRingan 45s linear infinite!important}
+@keyframes naikRingan{to{transform:translateY(-660px)}}
+section h2::after{transform-origin:left;animation:garisRingan 3s ease-in-out infinite!important}
+@keyframes garisRingan{50%{transform:scaleX(2)}}
+.kartu{will-change:auto!important}
+
+@media(prefers-reduced-motion:reduce){header::before,section h2::after{animation:none!important}}
