@@ -2,8 +2,8 @@
 // Lebih dari 1 orang: ["Nama Satu", "Nama Dua"]
 // Belum ada: biarkan []
 const PENGURUS = [
-  { jabatan: "Ketua", nama: ["Viorel Fathan Damariski\nIlmu Hukum"] },
-  { jabatan: "Wakil Ketua", nama: ["Lutfi Hakim\nHubungan Internasiona"l] },
+  { jabatan: "Ketua", nama: ["Viorel Fathan Damariski"] },
+  { jabatan: "Wakil Ketua", nama: ["Lutfi Hakim"] },
   { jabatan: "Sekretaris", nama: [] },
   { jabatan: "Bendahara", nama: [] },
 ];
