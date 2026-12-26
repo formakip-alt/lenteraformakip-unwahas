@@ -106,3 +106,19 @@ section h2::after{transform-origin:left;animation:garisRingan 3s ease-in-out inf
 .kartu{will-change:auto!important}
 
 @media(prefers-reduced-motion:reduce){header::before,section h2::after{animation:none!important}}
+/* ===== VISI MISI KE BAWAH + STRUKTUR ===== */
+#tentang .wrap{background:#fff!important}
+#isi-tentang .grid{grid-template-columns:1fr!important}
+#isi-tentang .grid>.kartu{grid-column:auto!important;grid-row:auto!important;min-height:0!important}
+#tentang .tutup{position:sticky;top:0;float:right;right:auto;z-index:2}
+.struktur{margin-top:32px;text-align:center}.struktur h3{font-size:20px;margin-bottom:16px}
+.inti{display:flex;flex-direction:column;align-items:center}
+.jabatan{width:100%;max-width:320px;padding:12px 16px;border-radius:14px;background:#eef6f5;border:1px solid #cfe5e2;position:relative;margin-bottom:18px}
+.jabatan::after{content:"";position:absolute;left:50%;bottom:-19px;width:2px;height:18px;background:#e5a93a}
+.jabatan:first-child{background:#02666a;border-color:#02666a;color:#fff}
+.jabatan small{display:block;font-size:12px;font-weight:700;opacity:.8}.jabatan strong{font-size:15px}
+.daftar-dept{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding-top:14px;border-top:2px solid #e5a93a;text-align:left}
+.dept{padding:16px;border-radius:14px;border:1px solid #cfe5e2;border-top:4px solid #02666a;background:#fff}
+.dept h4{font-size:14px;margin-bottom:4px}.dept p,.dept li{font-size:13px}.dept ul{padding-left:18px}
+.sekre{margin-top:18px;font-size:13px;font-weight:700}
+@media(max-width:560px){.daftar-dept{grid-template-columns:1fr}}
