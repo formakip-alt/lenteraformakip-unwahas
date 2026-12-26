@@ -109,3 +109,15 @@ document.addEventListener("pointerdown", e => {
     { duration: 500, easing: "ease-out" }
   ).onfinish = () => riak.remove();
 });
+// Kartu miring mengikuti mouse
+if (matchMedia("(hover: hover) and (prefers-reduced-motion: no-preference)").matches) {
+  document.addEventListener("pointermove", e => {
+    const kartu = e.target.closest(".kartu");
+    document.querySelectorAll(".kartu").forEach(k => { if (k !== kartu) k.style.transform = ""; });
+    if (!kartu) return;
+    const r = kartu.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - 0.5;
+    const y = (e.clientY - r.top) / r.height - 0.5;
+    kartu.style.transform = `perspective(700px) rotateY(${x * 10}deg) rotateX(${-y * 10}deg) translateY(-6px)`;
+  });
+}
