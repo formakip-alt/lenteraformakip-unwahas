@@ -23,6 +23,9 @@ time{font-size:13px;font-weight:700;color:var(--teal)}
 .klik{border-top-color:var(--gold);transition:transform .15s}.klik:hover{transform:translateY(-4px)}.klik .btn{margin-top:18px}
 #tentang{display:none}
 #tentang:target{display:block}
+.menu a{background:#e5a93a;color:#0a4255}
+.menu a:hover{background:#f2c566}
+.menu a.aktif{background:#02666a;color:#fff}
 #kegiatan{background:var(--mist)}#laporan{background:var(--navy);color:#fff}
 footer{background:var(--teal);color:#fff;text-align:center;padding:30px 22px;font-size:13px}footer a{text-decoration:underline}
 @media(max-width:720px){.hero{grid-template-columns:1fr;padding-top:36px}.hero img{order:-1;max-width:260px;margin:auto}h1{font-size:29px}section{padding:48px 0}}
