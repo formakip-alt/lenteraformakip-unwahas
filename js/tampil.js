@@ -80,3 +80,20 @@ document.querySelectorAll('a[href="#laporan"]').forEach(a => a.addEventListener(
 tutupLapor.addEventListener("click", () => aturLapor(false));
 jendelaLapor.addEventListener("click", e => { if (e.target === jendelaLapor) aturLapor(false); });
 document.addEventListener("keydown", e => { if (e.key === "Escape") aturLapor(false); });
+// Animasi halus saat digulir
+window.addEventListener("load", () => {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const muncul = new IntersectionObserver(daftar => daftar.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.style.opacity = "";
+    e.target.animate(
+      [{ opacity: 0, transform: "translateY(30px)" }, { opacity: 1, transform: "none" }],
+      { duration: 700, easing: "ease-out" }
+    );
+    muncul.unobserve(e.target);
+  }), { threshold: 0.15 });
+  document.querySelectorAll("section:not(#tentang):not(#laporan) :is(h2, .sub, .kartu)").forEach(el => {
+    el.style.opacity = "0";
+    muncul.observe(el);
+  });
+});
