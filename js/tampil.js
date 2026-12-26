@@ -97,3 +97,15 @@ window.addEventListener("load", () => {
     muncul.observe(el);
   });
 });
+// Tanda saat layar diklik
+document.addEventListener("pointerdown", e => {
+  const riak = document.createElement("span");
+  riak.style.cssText = "position:fixed;z-index:99;width:40px;height:40px;margin:-20px 0 0 -20px;border-radius:50%;border:3px solid #e5a93a;background:rgba(229,169,58,.25);pointer-events:none";
+  riak.style.left = e.clientX + "px";
+  riak.style.top = e.clientY + "px";
+  document.body.appendChild(riak);
+  riak.animate(
+    [{ transform: "scale(.3)", opacity: 1 }, { transform: "scale(1.6)", opacity: 0 }],
+    { duration: 500, easing: "ease-out" }
+  ).onfinish = () => riak.remove();
+});
