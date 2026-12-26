@@ -44,3 +44,21 @@ const pengamat = new IntersectionObserver(daftar => daftar.forEach(e => {
   a.classList.toggle("aktif", e.isIntersecting);
 }), { rootMargin: "-45% 0px -50% 0px" });
 document.querySelectorAll("section").forEach(s => pengamat.observe(s));
+// Tentang Kami sebagai jendela mengambang
+const jendela = document.getElementById("tentang");
+pengamat.unobserve(jendela);
+const tutup = buat("button", "×", "tutup");
+tutup.setAttribute("aria-label", "Tutup");
+document.getElementById("isi-tentang").prepend(tutup);
+function aturJendela(buka) {
+  jendela.classList.toggle("buka", buka);
+  document.body.style.overflow = buka ? "hidden" : "";
+  if (buka) tutup.focus({ preventScroll: true });
+}
+document.querySelector('.menu a[href="#tentang"]').addEventListener("click", e => {
+  e.preventDefault();
+  aturJendela(true);
+});
+tutup.addEventListener("click", () => aturJendela(false));
+jendela.addEventListener("click", e => { if (e.target === jendela) aturJendela(false); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") aturJendela(false); });
