@@ -21,7 +21,7 @@ if (PENGUMUMAN.length) {
     if (p.link) kartu.append(tautan("Lihat selengkapnya", p.link, "lanjut"));
     daftar.append(kartu);
   });
-  tambah(isi, buat("h2", "Pengumuman"), buat("p", "Informasi penting untuk anggota.", "sub"), daftar);
+  tambah(isi, buat("h2", "Pengumuman"), buat("p", "Informasi Penting.", "sub"), daftar);
   bagianBaru.append(isi);
   document.getElementById("kegiatan").before(bagianBaru);
 
