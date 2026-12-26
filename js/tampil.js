@@ -62,3 +62,21 @@ document.querySelector('.menu a[href="#tentang"]').addEventListener("click", e =
 tutup.addEventListener("click", () => aturJendela(false));
 jendela.addEventListener("click", e => { if (e.target === jendela) aturJendela(false); });
 document.addEventListener("keydown", e => { if (e.key === "Escape") aturJendela(false); });
+// Kanal Laporan sebagai jendela mengambang
+const jendelaLapor = document.getElementById("laporan");
+pengamat.unobserve(jendelaLapor);
+const tutupLapor = buat("button", "×", "tutup");
+tutupLapor.setAttribute("aria-label", "Tutup");
+document.getElementById("isi-laporan").prepend(tutupLapor);
+function aturLapor(buka) {
+  jendelaLapor.classList.toggle("buka", buka);
+  document.body.style.overflow = buka ? "hidden" : "";
+  if (buka) tutupLapor.focus({ preventScroll: true });
+}
+document.querySelectorAll('a[href="#laporan"]').forEach(a => a.addEventListener("click", e => {
+  e.preventDefault();
+  aturLapor(true);
+}));
+tutupLapor.addEventListener("click", () => aturLapor(false));
+jendelaLapor.addEventListener("click", e => { if (e.target === jendelaLapor) aturLapor(false); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") aturLapor(false); });
