@@ -51,3 +51,15 @@ header .hero>img{box-shadow:0 0 0 14px rgba(255,255,255,.12),0 30px 40px rgba(0,
 header .hero>img{box-shadow:0 0 0 14px rgba(255,255,255,.12)!important;animation:none!important}
 .kartu{transition:transform .6s cubic-bezier(.22,1,.36,1),box-shadow .6s ease!important;will-change:transform}
 header .btn{transition:transform .25s ease,box-shadow .25s ease}
+/* ===== GAYA KACA MODERN ===== */
+body{background:linear-gradient(160deg,#e3f3f1,#fdf4de 45%,#e2eef8) fixed!important}
+section,#kegiatan,#pengumuman,#transparansi{background:transparent!important;border:0}
+nav{background:transparent!important;border:0!important;top:10px!important}
+nav .wrap{background:rgba(255,255,255,.6);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.8);border-radius:20px;box-shadow:0 8px 28px rgba(10,66,85,.12)}
+header{margin:24px 14px 0;border-radius:28px!important}
+header .hero>div{background:rgba(255,255,255,.12);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.28);border-radius:24px;padding:32px}
+section{padding:40px 0!important}
+section:not(#tentang):not(#laporan) .wrap{background:rgba(255,255,255,.45);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.85);border-radius:28px;padding:32px 28px;width:calc(100% - 28px);box-shadow:0 12px 34px rgba(10,66,85,.08)}
+.kartu{background:rgba(255,255,255,.65)!important;border:1px solid rgba(255,255,255,.95)!important;border-radius:20px!important}
+#tentang .wrap,#laporan .wrap{background:rgba(255,255,255,.88)!important;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+@media(max-width:720px){header .hero>div{padding:22px}section:not(#tentang):not(#laporan) .wrap{padding:24px 18px}}
