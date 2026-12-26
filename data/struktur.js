@@ -3,7 +3,7 @@
 // Belum ada: biarkan []
 const PENGURUS = [
   { jabatan: "Ketua", nama: ["Viorel Fathan Damariski.\nIlmu Hukum"] },
-  { jabatan: "Wakil Ketua", nama: ["Lutfi Hakim.\nHubungan Internasional] },
+  { jabatan: "Wakil Ketua", nama: ["Lutfi Hakim.\nHubungan Internasiona"l] },
   { jabatan: "Sekretaris", nama: [] },
   { jabatan: "Bendahara", nama: [] },
 ];
