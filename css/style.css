@@ -130,3 +130,4 @@ section h2::after{transform-origin:left;animation:garisRingan 3s ease-in-out inf
 .jabatan:hover,.dept:hover{transform:translateY(-4px)}
 .inti .jabatan{margin-bottom:22px}
 .jabatan::after{bottom:-23px;height:18px;width:3px}
+.kartu p,.kartu h3,time,.sub,.jabatan strong,.dept h4,.dept p,.dept li,ol li{white-space:pre-line}
