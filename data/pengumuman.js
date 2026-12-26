@@ -1,9 +1,9 @@
 // ===== EDIT PENGUMUMAN DI SINI =====
 const PENGUMUMAN = [
   {
-    tanggal: "Tanggal pengumuman",
-    judul: "Contoh: Pengumpulan Berkas",
-    keterangan: "Isi pengumuman ditulis di sini.",
+    tanggal: "Desember 2026 - Januari 2027",
+    judul: "Proses Seleksi",
+    keterangan: "Silahkan Klik Kegiatan untuk melakukan pendaftaran dan melihat panduan",
     link: ""
   },
 ];
